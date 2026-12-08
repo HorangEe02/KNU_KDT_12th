@@ -23,7 +23,7 @@ KBO 10개 구단, 전국 8개 도시, 연간 720경기 — 원정 응원러를 �
 └───────────────────────────┬──────────────────────────────────┘
               ┌─────────────┼─────────────┬──────────────────┐
               ▼             ▼             ▼                  ▼
-        Gemini 2.5    Kakao / OSRM    KMA / TourAPI     Cloud Firestore
+        Gemini        Kakao / OSRM    KMA / TourAPI     Cloud Firestore
         (Tool SDK)    (3-tier route)  (단기예보)         (visited · plans)
 ```
 
@@ -31,7 +31,7 @@ KBO 10개 구단, 전국 8개 도시, 연간 720경기 — 원정 응원러를 �
 
 | 서비스 | URL | 상태 |
 |---|---|---|
-| **Next.js (Phase 6 · 현재)** | https://my-web-app--mini12-310f5.asia-east1.hosted.app | ✅ Live |
+| **Next.js (Phase 6 · 현재)** | https://my-web-app--mini12-310f5.asia-east1.hosted.app | ⏸️ 현재 중단 (2026-12-08 확인 시 404) |
 | ~~레거시 Streamlit (Phase 5a)~~ | ~~away-game-companion.asia-northeast3.run.app~~ | 🗑️ 2026-04-19 삭제 (Cloud Run · Artifact Registry · gemini-api-key) |
 
 ### ✅ 배포 smoke test 결과 (2026-04-19)
@@ -63,7 +63,7 @@ KBO 10개 구단, 전국 8개 도시, 연간 720경기 — 원정 응원러를 �
 - **/matches**: Plotly 승률 게이지 + 최근 3년 원정 승률 막대 (scikit-learn 모델 계수 → TS 이식)
 - **/map**: React-Leaflet 4 레이어 지도 + **3-tier 길찾기 폴백** (Kakao → OSRM → Haversine)
 - **/places**: 10 구장별 맛집 · 숙소 · 관광지 POI + 거리×평점 산점도
-- **/ai**: Gemini 2.5 Flash Lite 스트리밍 챗봇 + 6 tool calling + Multi-Agent + 🎬 Mock 시연
+- **/ai**: Gemini 스트리밍 챗봇 + 9 tool calling + Multi-Agent + 🎬 Mock 시연
 - **/badges**: Stadium Tour 10 구장 체크 + Firestore 이중화 (graceful localStorage fallback)
 - **공유**: URL 직렬화 primary + Firestore 단축 링크 optional
 - **모바일 최적화** (2026-04-19): viewport meta · safe-area-inset · 44px 터치 타깃 · BottomSheet snap 동적화 · POI 페이지네이션 · iPad 반응형 사이드바 · AI 전용 모바일 뷰
@@ -240,9 +240,9 @@ firebase deploy --only apphosting --project mini12-310f5
 - **Firebase Admin SDK v13** — Firestore 서버 호출 (선택)
 
 **AI / LLM 레이어**
-- **Gemini 2.5 Flash Lite** (`@ai-sdk/google` + `createGoogleGenerativeAI`)
+- **Gemini** (`@ai-sdk/google` + `createGoogleGenerativeAI`)
 - **Vercel AI SDK v6** `streamText` + `tool()` + `stepCountIs(5)`
-- **6 tool calling**: search_game · predict_win_rate · get_weather · find_places · get_route · search_knowledge
+- **9 tool calling**: search_game · predict_win_rate · get_weather · find_places · get_route · search_knowledge · get_team_ranking · get_player_stats · get_live_score
 - **Multi-Agent 프롬프트** (일정/전략/장소 + 최종 Synthesizer)
 - **인메모리 BM25-lite RAG** (ChromaDB 대신 tips.json 45 items 대상 경량화)
 - **🎬 Mock 시연 모드** (네트워크 장애 대비 사전 녹화 응답)

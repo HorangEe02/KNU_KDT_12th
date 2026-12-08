@@ -148,12 +148,12 @@
 |------|------|
 | **주제** | KBO 10개 구단·전국 8개 도시·연간 720경기 원정 응원러를 위한 올인원 플래너 (6페이지) |
 | **데이터 → 서비스** | scikit-learn 승률 예측 모델을 TypeScript로 이식 · 3-tier 길찾기 폴백(Kakao → OSRM → Haversine) |
-| **AI 통합** | Gemini 2.5 Flash Lite 스트리밍 챗봇 + 6 Tool Calling + Multi-Agent |
+| **AI 통합** | Gemini 스트리밍 챗봇 + 9 Tool Calling + Multi-Agent |
 | **성과** | Firebase App Hosting **라이브 배포** · 모바일 자동 테스트 **138/138 PASS** · Secret Manager 7종 · GitHub auto-rollout |
-| **기술** | Next.js 16 · React 19 · Gemini 2.5 · React-Leaflet · Cloud Firestore · Firebase App Hosting |
+| **기술** | Next.js 16 · React 19 · Gemini · React-Leaflet · Cloud Firestore · Firebase App Hosting |
 | **역할** | 팀 |
 
-📂 [Phase12 폴더](./Phase12) · 🌐 [Live Demo](https://my-web-app--mini12-310f5.asia-east1.hosted.app)
+📂 [Phase12 폴더](./Phase12) · 🌐 [Live Demo](https://my-web-app--mini12-310f5.asia-east1.hosted.app) (현재 중단 · 2026-12-08 확인 시 404)
 
 ---
 
