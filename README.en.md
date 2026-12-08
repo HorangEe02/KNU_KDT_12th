@@ -131,12 +131,12 @@
 |------|------|
 | **Topic** | An all-in-one planner for KBO away-game fans across 10 clubs · 8 cities · 720 games/year (6 pages) |
 | **Data → service** | scikit-learn win-probability model ported to TypeScript · 3-tier routing fallback (Kakao → OSRM → Haversine) |
-| **AI integration** | Gemini 2.5 Flash Lite streaming chatbot + 6 Tool Calls + multi-agent |
+| **AI integration** | Gemini streaming chatbot + 9 Tool Calls + multi-agent |
 | **Results** | **Live deployment** on Firebase App Hosting · mobile auto-tests **138/138 PASS** · 7 Secret Manager secrets · GitHub auto-rollout |
-| **Tech** | Next.js 16 · React 19 · Gemini 2.5 · React-Leaflet · Cloud Firestore · Firebase App Hosting |
+| **Tech** | Next.js 16 · React 19 · Gemini · React-Leaflet · Cloud Firestore · Firebase App Hosting |
 | **Role** | Team |
 
-📂 [Phase12 folder](./Phase12) · 🌐 [Live Demo](https://my-web-app--mini12-310f5.asia-east1.hosted.app)
+📂 [Phase12 folder](./Phase12) · 🌐 [Live Demo](https://my-web-app--mini12-310f5.asia-east1.hosted.app) (currently offline · 404 when checked on 2026-12-08)
 
 ---
 
