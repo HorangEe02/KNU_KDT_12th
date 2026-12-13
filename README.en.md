@@ -214,7 +214,6 @@ Phase 13&14 Integrated AI svc    FastAPI ×2 · RAG · KcELECTRA · Docker · Tu
 | | |
 |------|------|
 | **GitHub** | [github.com/HorangEe02](https://github.com/HorangEe02) |
-| **Email** | admin@example.com |
 | **Notion Portfolio** | [Open](https://www.notion.so/31879104c6f38039a53cfaa4b64ef712) |
 
 ---

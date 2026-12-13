@@ -20,8 +20,8 @@ import pandas as pd
 # ============================================================
 # 1. API 설정
 # ============================================================
-CLIENT_ID = "YOUR_NAVER_CLIENT_ID"
-CLIENT_SECRET = "YOUR_NAVER_CLIENT_SECRET"
+CLIENT_ID = os.environ.get("NAVER_CLIENT_ID", "")
+CLIENT_SECRET = os.environ.get("NAVER_CLIENT_SECRET", "")
 
 # 저장 경로 설정
 SAVE_DIR = "data_naver"

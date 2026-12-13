@@ -231,7 +231,6 @@ Phase 13&14 통합 AI 서비스       FastAPI ×2 · RAG · KcELECTRA · Docker 
 | | |
 |------|------|
 | **GitHub** | [github.com/HorangEe02](https://github.com/HorangEe02) |
-| **Email** | admin@example.com |
 | **Notion 포트폴리오** | [바로가기](https://www.notion.so/31879104c6f38039a53cfaa4b64ef712) |
 
 ---

@@ -42,8 +42,8 @@ from selenium.common.exceptions import (
 # ============================================================
 # 1. 설정
 # ============================================================
-USER_ID = "your-id@example.com"
-PASSWD = "your-password"
+USER_ID = os.environ.get("JOBPLANET_USER_ID", "")
+PASSWD = os.environ.get("JOBPLANET_PASSWORD", "")
 
 LOGIN_URL = "https://www.jobplanet.co.kr/users/sign_in"
 BASE_URL = "https://www.jobplanet.co.kr"

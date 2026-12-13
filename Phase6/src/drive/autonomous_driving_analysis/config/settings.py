@@ -17,14 +17,14 @@ load_dotenv()
 # ============================================================
 # Naver OpenAPI 설정
 # ============================================================
-NAVER_CLIENT_ID = os.getenv("NAVER_CLIENT_ID", "YOUR_NAVER_CLIENT_ID")
-NAVER_CLIENT_SECRET = os.getenv("NAVER_CLIENT_SECRET", "YOUR_NAVER_CLIENT_SECRET")
+NAVER_CLIENT_ID = os.getenv("NAVER_CLIENT_ID", "")
+NAVER_CLIENT_SECRET = os.getenv("NAVER_CLIENT_SECRET", "")
 
 # ============================================================
 # 잡플래닛 로그인 정보
 # ============================================================
-JOBPLANET_USER_ID = os.getenv("JOBPLANET_USER_ID", "your-id@example.com")
-JOBPLANET_PASSWORD = os.getenv("JOBPLANET_PASSWORD", "your-password")
+JOBPLANET_USER_ID = os.getenv("JOBPLANET_USER_ID", "")
+JOBPLANET_PASSWORD = os.getenv("JOBPLANET_PASSWORD", "")
 
 # ============================================================
 # 크롤링 대상 기업 리스트 (자율주행/모빌리티 특화)
